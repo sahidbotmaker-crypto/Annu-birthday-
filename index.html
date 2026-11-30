@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Annu 🎀</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fff7fa;
+    color: #a85e7e;
+    overflow-x: hidden;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+section {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #d879a2;
+}
+
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(140deg,#ffe2ed,#fff,#fbd5e5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    margin: 15px;
+}
+
+.hero h2 {
+    font-size: 38px;
+}
+
+.hero p {
+    margin-top: 18px;
+}
+
+.btn {
+    background: linear-gradient(120deg,#f6a8c6,#d978a2);
+    color: white;
+    padding: 13px 27px;
+    border-radius: 30px;
+    margin-top: 22px;
+    box-shadow: 0 5px 15px #e99cbd66;
+}
+
+.card {
+    background: white;
+    max-width: 430px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 30px #e9b4cc55;
+    line-height: 2;
+}
+
+.photo {
+    width: 235px;
+    height: 290px;
+    padding: 9px;
+    background: white;
+    border: 2px solid #f4b6d0;
+    border-radius: 120px 120px 25px 25px;
+    margin: 25px auto;
+    box-shadow: 0 10px 30px #e9b4cc66;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+.heading {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.letter-text, #gift {
+    display: none;
+    margin-top: 20px;
+}
+
+#gift {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    line-height: 2;
+}
+
+.music {
+    position: fixed;
+    right: 18px;
+    bottom: 20px;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: #e78caf;
+    color: white;
+    font-size: 20px;
+    z-index: 10;
+}
+
+footer {
+    padding: 40px 15px;
+    background: #ffe8f1;
+    text-align: center;
+    line-height: 2;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: rise 6s linear forwards;
+    z-index: 5;
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes float {
+    50% { transform: translateY(-12px); }
+}
+
+.bow {
+    font-size: 65px;
+    animation: float 2s infinite;
+}
+
+#intro {
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(135deg,#ffe4ef,#fff,#fbd5e5);
+}
+
+.intro-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 28px;
+    text-align: center;
+    max-width: 380px;
+    box-shadow: 0 10px 35px #e5a7c455;
+}
+
+#intro p {
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+
+<div id="intro">
+    <div class="intro-card">
+        <div class="bow">🎀</div>
+        <h1>Hey Annu!</h1>
+        <p>A little surprise is waiting for you.</p>
+        <button class="btn" onclick="start()">Open Surprise ♡</button>
+    </div>
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+    <div style="font-size:35px">🌸 🎀 🌸</div>
+    <p>A SPECIAL DAY FOR SOMEONE SPECIAL</p>
+    <h1>Happy Birthday</h1>
+    <h2>Annu ♡</h2>
+    <p>29 November · Your Special Day</p>
+    <button class="btn" onclick="go('photo')">Explore Surprise ↓</button>
+</section>
+
+<!-- PHOTO -->
+
+<section id="photo">
+    <h2 class="heading">A Beautiful Soul ♡</h2>
+    <p>Your special day, your beautiful smile.</p>
+
+    <div class="photo">
+        <img src="Annu.jpg" alt="Annu">
+    </div>
+
+    <h2>Stay Beautiful, Annu 🌷</h2>
+</section>
+
+<!-- WISH -->
+
+<section style="background:#fff0f6">
+    <h2 class="heading">A Birthday Wish 💗</h2>
+
+    <div class="card">
+        Happy Birthday, Annu! 🎂
+
+        May your life always be filled
+        with happiness, laughter and
+        beautiful memories.
+
+        May all your dreams come true.
+        Keep smiling and shining.
+
+        You deserve all the happiness
+        in the world! 🌸
+
+        <div style="font-size:30px">🎀 💗 🌷</div>
+    </div>
+</section>
+
+<!-- LETTER -->
+
+<section>
+    <h2 class="heading">A Letter For You 💌</h2>
+
+    <div class="card">
+        <div style="font-size:55px">💌</div>
+        <h2>Dear Annu,</h2>
+
+        <button class="btn" onclick="letter()">Open Letter</button>
+
+        <div class="letter-text" id="letter">
+            On your special day, I wish you
+            endless happiness and beautiful
+            moments.
+
+            May your journey ahead be filled
+            with success, laughter and love.
+
+            Never stop being yourself.
+
+            Happy Birthday once again! 💗
+        </div>
+    </div>
+</section>
+
+<!-- GIFT -->
+
+<section style="background:#fff0f6">
+    <h2 class="heading">A Little Gift 🎁</h2>
+
+    <div style="font-size:80px">🎁</div>
+
+    <button class="btn" onclick="gift()">Unwrap Gift</button>
+
+    <div id="gift">
+        <h2>Surprise Annu! 💗</h2>
+        <p>
+            May every day bring you
+            a new reason to smile.
+
+            Wishing you a wonderful year ahead! 🌸
+        </p>
+    </div>
+</section>
+
+<!-- FINAL -->
+
+<section>
+    <h2 class="heading">Make A Wish ✨</h2>
+    <div style="font-size:65px">🎂</div>
+    <button class="btn" onclick="celebrate()">Celebrate 🎊</button>
+    <p id="final" style="margin-top:25px"></p>
+</section>
+
+<footer>
+    <h2>Happy Birthday Annu ♡</h2>
+    Made with lots of wishes 🎀
+    <p>29 November</p>
+</footer>
+
+<!-- MUSIC -->
+
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music" onclick="playMusic()" id="musicBtn">♫</button>
+
+<script>
+
+function start() {
+    document.getElementById("intro").style.display = "none";
+    playMusic();
+}
+
+function go(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+let playing = false;
+
+function playMusic() {
+    const audio = document.getElementById("music");
+
+    if (!playing) {
+        audio.play().then(() => {
+            playing = true;
+            document.getElementById("musicBtn").innerHTML = "Ⅱ";
+        }).catch(() => {
+            document.getElementById("musicBtn").innerHTML = "♫";
+        });
+    } else {
+        audio.pause();
+        playing = false;
+        document.getElementById("musicBtn").innerHTML = "♫";
+    }
+}
+
+function letter() {
+    const el = document.getElementById("letter");
+    el.style.display = el.style.display === "block" ? "none" : "block";
+}
+
+function gift() {
+    document.getElementById("gift").style.display = "block";
+    confetti();
+}
+
+function confetti() {
+    const colors = ["#f5a8c7","#ffffff","#e78caf","#ffd6e6"];
+
+    for(let i=0;i<80;i++) {
+        const c = document.createElement("div");
+        c.style.position = "fixed";
+        c.style.top = "-15px";
+        c.style.left = Math.random()*100+"vw";
+        c.style.width = "9px";
+        c.style.height = "12px";
+        c.style.background = colors[Math.floor(Math.random()*colors.length)];
+        c.style.zIndex = "50";
+        c.style.pointerEvents = "none";
+        c.style.animation = "rise 4s linear";
+        document.body.appendChild(c);
+        setTimeout(()=>c.remove(),4000);
+    }
+}
+
+function celebrate() {
+    confetti();
+    document.getElementById("final").innerHTML =
+        "Happy Birthday Once Again, Annu! 🎂💗";
+}
+
+setInterval(() => {
+    const h = document.createElement("div");
+    h.className = "heart";
+    h.innerHTML = ["💗","💕","🌸","🎀","✨"][Math.floor(Math.random()*5)];
+    h.style.left = Math.random()*100+"vw";
+    h.style.fontSize = (15+Math.random()*20)+"px";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),6000);
+},700);
+
+</script>
+
+</body>
+</html>
